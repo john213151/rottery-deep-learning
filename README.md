@@ -13,6 +13,13 @@ rottery deep learning with python and tensorflow.
 
 ```
 
+
+
+
+
+<img width="750" height="1238" alt="IMG_1913" src="https://github.com/user-attachments/assets/e0802677-7b65-46d4-b5da-9a5adc49e777" />
+<img width="3024" height="4032" alt="IMG_1907" src="https://github.com/user-attachments/assets/2020b478-0789-4af0-ac01-16209405e905" />
+
 로또 예측,, 
 <img width="1200" height="159" alt="rottery result" src="https://github.com/user-attachments/assets/86aae7e5-10e0-4f08-add4-6c429704ef2c" />
 
