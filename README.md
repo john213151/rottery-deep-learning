@@ -39,5 +39,7 @@ rottery deep learning with python and tensorflow.
 
 ## License & Copyright
 Copyright © 2026 김진욱 (Jinuk Kim). All rights reserved.  
-All source code, hardware designs, and demonstration media in this repository are the intellectual property of the author. Unauthorized reproduction or commercial use is strictly prohibited.
+All source code, hardware designs, and demonstration media in this repository are the intellectual property of the author. 
+Unauthorized reproduction or commercial use is strictly prohibited.
+
 Contact: [fryders.warth@gmail.com]
