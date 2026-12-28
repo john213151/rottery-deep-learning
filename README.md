@@ -1,5 +1,6 @@
 # rottery-deep-learning
 rottery deep learning with python and tensorflow.
+Copyright (c) 2026 김진욱. All rights reserved.
 
 
 ```
