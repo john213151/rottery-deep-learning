@@ -1,7 +1,7 @@
 # rottery-deep-learning
 rottery deep learning with python and tensorflow.
 
-Copyright (c) 2026 김진욱. All rights reserved.
+
 
 
 ```
@@ -35,3 +35,10 @@ Copyright (c) 2026 김진욱. All rights reserved.
 
 
 :-)
+
+
+## License & Copyright
+Copyright © 2026 김진욱. All rights reserved.  
+All source code, hardware designs (CAD/schematics), and demonstration media in this repository are the intellectual property of the author. Unauthorized reproduction or commercial use is strictly prohibited.  
+
+Contact: [fryders.warth@gmail.com]
