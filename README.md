@@ -38,4 +38,4 @@ rottery deep learning with python and tensorflow.
 
 
 ## License & Copyright
-Copyright © 2026 김진욱 (Jinuk Kim). All rights reserved. 
+Copyright © 2026 john213151. All rights reserved. 
